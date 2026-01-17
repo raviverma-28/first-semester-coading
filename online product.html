@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Product Page - Simple</title>
+
+  <style>
+    /* simple reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;   /* font */
+    }
+
+    /* page layout */
+    body {
+      background: #f7f8fb;              /* background color */
+      color: #111;                       /* text color */
+      padding: 20px;                     /* padding */
+    }
+
+    /* header (block element) */
+    .site-header {
+      display: block;                    /* block */
+      background: #222;
+      color: #fff;
+      padding: 12px;                     /* padding */
+      text-align: center;
+      margin-bottom: 18px;               /* margin */
+    }
+
+    /* container */
+    .container {
+      max-width: 420px;                  /* width limitation */
+      margin: 0 auto;                    /* center container */
+    }
+
+    /* product card */
+    .product-card {
+      background: #fff;                  /* color */
+      border: 1px solid #e0e4ef;         /* border */
+      padding: 12px;                     /* padding */
+      width: 100%;                       /* width */
+      height: auto;                      /* height */
+      border-radius: 6px;                /* border radius */
+    }
+
+    /* product image styling */
+    .product-image {
+      width: 100%;                       /* width */
+      height: 200px;                     /* height */
+      object-fit: cover;
+      display: block;                    /* block-level */
+      margin-bottom: 10px;               /* margin */
+      border: 1px solid #ddd;            /* border */
+    }
+
+    /* text styling */
+    .product-title {
+      font-size: 18px;                   /* font size */
+      margin-bottom: 6px;                /* margin */
+      font-weight: bold;
+    }
+
+    .product-desc {
+      font-size: 14px;                   /* text size */
+      color: #444;                       /* color */
+      margin-bottom: 10px;               /* margin */
+    }
+
+    /* price row */
+    .price-row {
+      margin-bottom: 12px;               /* margin */
+    }
+
+    .price {
+      font-weight: 700;
+      color: #0b6b3a;                    /* color */
+      margin-right: 8px;                 /* margin */
+      display: inline;                   /* inline */
+    }
+
+    .old-price {
+      color: #888;                       /* color */
+      text-decoration: line-through;
+      display: inline;                   /* inline */
+    }
+
+    /* Add to cart button */
+    .add-cart {
+      display: block;                    /* block */
+      width: 100%;                       /* width */
+      padding: 10px;                     /* padding */
+      background: #0066cc;               /* background color */
+      color: #fff;                       /* text color */
+      border: none;
+      border-radius: 4px;                /* border */
+      cursor: pointer;
+      font-size: 16px;                   /* text size */
+    }
+
+    /* small responsive tweak */
+    @media (max-width: 200px) {
+      .product-image {
+        height: 80px;                    /* height change */
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <h1>ROBOT'S-HUB</h1>
+  </header>
+
+  <main class="container">
+    <section class="product-card">
+
+      <img class="product-image" 
+           src="https://scx2.b-cdn.net/gfx/news/hires/2019/3-robot.jpg" 
+           alt="Product">
+
+      <h2 class="product-title">Classic  AI-ROBOTS</h2>
+
+      <p class="product-desc">
+        Built with lithium chargeble battery
+        <br> Available in multiple colors.
+      </p>
+
+      <div class="price-row">
+        <span class="price">₹999</span>
+        <span class="old-price">₹11,999</span>
+      </div>
+
+      <button class="add-cart">Add to Cart</button>
+
+    </section>
+  </main>
+
+</body>
+</html>

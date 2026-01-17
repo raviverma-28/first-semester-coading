@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Navigation Menu Using CSS Properties</title>
+
+  <style>
+    /* General Styling */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      background: black;
+      color: white;
+      padding: 10px;
+      border-radius: 10px;
+    }
+
+    /* BLOCK MENU */
+    .block-menu a {
+      display: block;
+      background: #3498db;
+      color: white;
+      padding: 10px;
+      margin: 5px 0;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    /* INLINE MENU */
+    .inline-menu a {
+      display: inline;
+      background: #27ae60;
+      color: white;
+      padding: 5px 10px;
+      margin: 5px;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+
+    /* INLINE-BLOCK MENU */
+    .inline-block-menu a {
+      display: inline-block;
+      background: #9b59b6;
+      color: white;
+      height: 50px;
+      width: 120px;
+      padding: 10px;
+      margin: 5px;
+      text-align: center;
+      line-height: 30px;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+
+    /* FLOAT MENU */
+    .float-menu a {
+      float: left;
+      background: #e67e22;
+      color: white;
+      padding: 10px 15px;
+      margin: 5px;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    /* CLEAR SECTION */
+    .clear-section {
+      clear: both;
+      background: #f4f4f4;
+      padding: 15px;
+      margin-top: 25px;
+      border: 1px solid #ccc;
+    }
+  </style>
+
+</head>
+<body>
+
+  <h1>Navigation Menu Demonstration</h1>
+
+  <!-- BLOCK MENU -->
+  <h2>Block Menu</h2>
+  <div class="block-menu">
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <!-- INLINE MENU -->
+  <h2>Inline Menu</h2>
+  <div class="inline-menu">
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <!-- INLINE-BLOCK MENU -->
+  <h2>Inline-Block Menu</h2>
+  <div class="inline-block-menu">
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <!-- FLOAT MENU -->
+  <h2>Float Menu</h2>
+  <div class="float-menu">
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <!-- CLEAR EXAMPLE -->
+  <div class="clear-section">
+    <p>This content appears after clearing floats.  
+    It will be displayed below the orange float menu above.</p>
+  </div>
+
+</body>
+</html>

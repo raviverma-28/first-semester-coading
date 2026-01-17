@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header / Navbar */
+        header {
+            width: 100%;
+            background: #1c1c1c;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 20px;
+            position: relative;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .navbar {
+            display: flex;
+            gap: 20px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .right-menu a {
+            color: white;
+            margin-left: 15px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        /* -----------------------
+           MOBILE MENU BUTTON
+        ------------------------ */
+        .menu-btn {
+            display: none;
+            cursor: pointer;
+            font-size: 28px;
+        }
+
+        /* -----------------------
+           MOBILE DROPDOWN MENU
+        ------------------------ */
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            text-align: center;
+            background: #2e2e2e;
+            padding: 20px 0;
+        }
+
+        .mobile-menu a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 0;
+            font-size: 18px;
+            display: block;
+        }
+
+        /* -----------------------
+           RESPONSIVE CODE
+        ------------------------ */
+        @media (max-width: 768px) {
+
+            .navbar {
+                display: none; /* hide desktop menu */
+            }
+
+            .menu-btn {
+                display: block; /* show hamburger */
+            }
+
+            header {
+                justify-content: space-between;
+            }
+
+            .mobile-menu.show {
+                display: flex;
+            }
+        }
+
+        /* Home Section */
+        .home-section {
+            padding: 30px;
+        }
+
+        .home-section h2 {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .home-section p {
+            margin-top: 5px;
+            font-size: 16px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">ShopEase</div>
+
+        <!-- Hamburger Menu Button -->
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+        <!-- Desktop Menu -->
+        <nav class="navbar">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <!-- Right Side Menu -->
+        <div class="right-menu">
+            <a href="#">Cart 🛒</a>
+            <a href="#">Login</a>
+        </div>
+    </header>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Categories</a>
+        <a href="#">Deals</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- Home Content -->
+    <section class="home-section">
+        <h2>Welcome to ShopEase!</h2>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </section>
+
+    <!-- JavaScript for Menu Toggle -->
+    <script>
+        function toggleMenu() {
+            document.getElementById("mobileMenu").classList.toggle("show");
+        }
+    </script>
+
+</body>
+</html>
